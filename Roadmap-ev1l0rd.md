@@ -9,3 +9,8 @@ Commits:
 15-12-2015
 ==========
 [b70942a6cee2e105585e56cc5f1e7f97953bdc8c](https://github.com/nasserievermeij/koffiefonds/commit/b70942a6cee2e105585e56cc5f1e7f97953bdc8c) - Worked on the css
+
+5-1-2016
+========
+* Added CSS - Still under construction
+* Added Navbar
