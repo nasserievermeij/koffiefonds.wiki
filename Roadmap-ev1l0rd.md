@@ -14,3 +14,7 @@ Commits:
 ========
 * Added CSS - Still under construction
 * Added Navbar
+
+7-1-2016
+========
+* Fixed parts of the layout.
