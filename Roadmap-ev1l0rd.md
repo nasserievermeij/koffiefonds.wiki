@@ -18,3 +18,4 @@ Commits:
 7-1-2016
 ========
 * Fixed parts of the layout.
+* Fixed user agent stylesheet being overriden by our css
