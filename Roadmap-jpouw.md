@@ -7,3 +7,8 @@
 =========
 * routes gemaakt 
 * plaatjes gezocht
+
+7-1-2016
+========
+* begonnen met teksten gaan  schrijven
+* extra route gemaakt
