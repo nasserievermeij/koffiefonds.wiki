@@ -19,3 +19,7 @@ Commits:
 ========
 * Fixed parts of the layout.
 * Fixed user agent stylesheet being overriden by our css
+
+8-1-2016
+========
+* Changed menubar links to match appropriate.
