@@ -7,3 +7,7 @@ Test text gemaakt, zodat de layout goed te zien is.
 ==========
 Het idee voor de layout, en dat mocht ik niet uitvoeren want dat wilde valentijn perse doen.
 bezig met de layout, samen met valentijn
+
+2016-1-8
+==========
+image toegevoegd, image in css verwerkt.
