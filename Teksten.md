@@ -1,13 +1,17 @@
 ...
-In de buurt van de routes heb je meer dan genoeg parkeergelegenheid.
+In de buurt van de routes is meer dan genoeg parkeergelegenheid.
 Je moet op bepaalde plekken wel betaald parkeren, maar op de meeste plekken mag je gewoon gratis parkeren.
 
 
-De kosten voor het gebruik van het parcours zijn €0,- omdat het een vrij begaanbaar bos is voor iedereen.
+Het gebruik van het parcours is gratis.
 
-Het soort fiets waar je op kan rijden is niet specifiek, maar wij zouden het aanraden om op een mountainbike of een normale fiets te rijden. wij raden u niet aan om met een racefiets 1 van de parcours af te leggen.
+Je kunt het beste op een mountainbike of crossfiets rijden.
 
-Regels voor het gebruik van het parcours zijn: Geen afval op de grond gooien, altijd op het parcours blijven, 
+Regels voor het gebruik van het parcours zijn: 
+* Geen afval achterlaten.
+* altijd op het parcours blijven.
+* niet zelf aan het parcours gaan graven of werken.
+ draag altijd een helm, houd rekening met medegebruikers en voetgangers, niet direct na zware regenval gaan rijden, rijd niet tegen de richting in. 
 
 
 
