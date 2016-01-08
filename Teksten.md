@@ -1,9 +1,9 @@
 ...
 In de buurt van de routes heb je meer dan genoeg parkeergelegenheid.
-Je moet op bepaalde plekken wel betaald parkeren, maar op de meeste plekken mag je gewoon vrij parkeren.
+Je moet op bepaalde plekken wel betaald parkeren, maar op de meeste plekken mag je gewoon gratis parkeren.
 
 
-De kosten voor het gebruik van het parcours is €0,- omdat het een vrij begaanbaar bos is voor iedereen.
+De kosten voor het gebruik van het parcours zijn €0,- omdat het een vrij begaanbaar bos is voor iedereen.
 
 Het soort fiets waar je op kan rijden is niet specifiek, maar wij zouden het aanraden om op een mountainbike of een normale fiets te rijden. wij raden u niet aan om met een racefiets 1 van de parcours af te leggen.
 
