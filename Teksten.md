@@ -9,9 +9,9 @@ Je kunt het beste op een mountainbike of crossfiets rijden.
 
 Regels voor het gebruik van het parcours zijn: 
 * Geen afval achterlaten.
-* altijd op het parcours blijven.
-* niet zelf aan het parcours gaan graven of werken.
- draag altijd een helm, houd rekening met medegebruikers en voetgangers, niet direct na zware regenval gaan rijden, rijd niet tegen de richting in. 
+* Altijd op het parcours blijven.
+* Niet zelf aan het parcours gaan graven of werken.
+* Draag altijd een helm, houd rekening met medegebruikers en voetgangers, niet direct na zware regenval gaan rijden, rijd niet tegen de richting in. 
 
 
 
