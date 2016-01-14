@@ -12,3 +12,7 @@
 ========
 * begonnen met teksten gaan  schrijven
 * extra route gemaakt
+
+14-1-2016
+=========
+* verder teksten getypt
