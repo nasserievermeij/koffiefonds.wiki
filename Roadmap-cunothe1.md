@@ -12,3 +12,8 @@ bezig met de layout, samen met valentijn
 ==========
 image toegevoegd, image in css verwerkt.
 menubalk kleur veranderd
+
+2016-1-15
+==========
+background size veranderd
+class ingesteld voor header images
