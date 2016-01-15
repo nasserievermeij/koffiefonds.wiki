@@ -1,4 +1,4 @@
-...
+
 In de buurt van de startpunten is parkeergelegenheid.
 
 Het gebruik van het parcours is gratis.
