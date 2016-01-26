@@ -18,4 +18,6 @@ Regels voor het gebruik van het parcours zijn:
 Als u in het bos bent dan en uw fiets gaat kapot dan kan u het beste naar bink fietsen of naar van rietschoten tweewielers gaan, want dat zijn de 2 dichtstbijzijnde fietsenmakers waar u dus uw fiets kan laten repareren.
 
 contactpagina:
-Voor tips en informatie kunt u mailen naar: mailto:tonvelzeboer@mtbamsterdamsebos.nl
+
+Voor tips en informatie kunt u mailen naar:
+mailto:tonvelzeboer@mtbamsterdamsebos.nl
