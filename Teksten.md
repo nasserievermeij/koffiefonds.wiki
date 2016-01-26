@@ -1,5 +1,6 @@
+De lengte en zwaarte van de parcours verschillen.
 
-In de buurt van de startpunten is parkeergelegenheid.
+Alle startpunten zijn in de buurt van de parkeerplaatsen.
 
 Het gebruik van het parcours is gratis.
 
