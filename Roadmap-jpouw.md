@@ -16,3 +16,8 @@
 14-1-2016
 =========
 * verder teksten getypt
+
+26-1-2016
+=========
+* achtergrond gezocht
+* teksten afgemaakt
