@@ -20,4 +20,5 @@ Als u in het bos bent dan en uw fiets gaat kapot dan kan u het beste naar bink f
 contactpagina:
 
 Voor tips en informatie kunt u mailen naar:
+
 mailto:tonvelzeboer@mtbamsterdamsebos.nl
