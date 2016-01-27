@@ -26,3 +26,7 @@ header images toegevoegd
 mobiele versie gemaakt voor schermen waarvan de breedte minder is dan 768pixels
 
 nieuwe achtergrond gevonden.
+
+2016-1-27
+==========
+code overgetypt vanwege het "ontzichtbare" teken.
