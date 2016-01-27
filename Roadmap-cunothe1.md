@@ -20,3 +20,9 @@ menubalk kleur veranderd
 background size veranderd
 
 header images toegevoegd
+
+2016-1-26
+==========
+mobiele versie gemaakt voor schermen waarvan de breedte minder is dan 768pixels
+
+nieuwe achtergrond gevonden.
