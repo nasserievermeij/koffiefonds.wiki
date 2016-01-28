@@ -2,7 +2,6 @@
 ==========
 Test text gemaakt, zodat de layout goed te zien is.
 
-
 2016-1-7
 ==========
 Het idee voor de layout, en dat mocht ik niet uitvoeren want dat wilde valentijn perse doen.
@@ -29,4 +28,16 @@ nieuwe achtergrond gevonden.
 
 2016-1-27
 ==========
-code overgetypt vanwege het "ontzichtbare" teken.
+code overgetypt vanwege het "onzichtbare" teken.
+
+lay-out definitief gerepareerd
+
+Readme geupdate
+
+2016-1-28
+==========
+kaarten pagina gemaakt.
+
+standaard lay-out gemaakt.
+
+nog geen kleur toegevoegd
