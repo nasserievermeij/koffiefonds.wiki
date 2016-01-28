@@ -28,3 +28,9 @@ contactpagina:
 Voor tips en informatie kunt u mailen naar:
 
 mailto:tonvelzeboer@mtbamsterdamsebos.nl
+
+Namen routes:
+linksboven: de korte route: eigenschap: Het is een korte route maar je ziet alsnog een hoop van het bos. 
+Rechtsboven: route door het bos: Eigenschap: Met deze route rijd je het meeste door het bos heen.
+Linksonder: route langs het water: Eigenschap: Met deze route rijdt u bijna alleen maar langs het water. 
+rechtsonder: route langs de roeibaan: Eigenschap: Bij deze route rijd je langs de roeibaan.
