@@ -7,6 +7,7 @@ Het gebruik van het parcours is gratis.
 Je kunt het beste op een mountainbike of crossfiets rijden.
 
 Regels voor het gebruik van het parcours zijn: 
+
 * Geen afval achterlaten.
 * Altijd op het parcours blijven.
 * Niet zelf aan het parcours gaan graven of werken.
