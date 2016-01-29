@@ -27,3 +27,7 @@
 * Laatste dingen aan de teksten veranderd
 * Routes goed en duidelijker getekend 
 * Routes een naam gegeven 
+
+29-1-2016
+==========
+* Favicon gemaakt
