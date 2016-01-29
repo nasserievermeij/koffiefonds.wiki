@@ -21,3 +21,9 @@
 =========
 * achtergrond gezocht
 * teksten afgemaakt
+
+28-1-2016
+==========
+* Laatste dingen aan de teksten veranderd
+* Routes goed en duidelijker getekend 
+* Routes een naam gegeven 
